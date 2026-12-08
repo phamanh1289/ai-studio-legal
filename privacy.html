@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AI Studio</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .muted { color: #8b949e; }
+    }
+    h1 { margin-bottom: 6px; font-size: 1.9rem; }
+    h2 { margin-top: 26px; font-size: 1.15rem; }
+    .muted { color: #57606a; font-size: 0.95rem; }
+    nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid #d0d7de; display: flex; gap: 20px; flex-wrap: wrap; }
+    a { color: #0969da; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — AI Studio</h1>
+  <p class="muted">Last updated: 2026-12-08</p>
+
+  <p><strong>AI Studio</strong> is a personal desktop application operated exclusively by its owner on the owner's own computer, connected only to the owner's own YouTube and TikTok accounts. It is not offered as a public multi-user service.</p>
+
+  <h2>1. Google / YouTube Data Accessed</h2>
+  <p>With the owner's explicit OAuth 2.0 authorization, AI Studio requests only the following Google/YouTube scope:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — used solely to upload videos created by the owner (along with title, description, tags, and privacy status chosen by the owner) to the owner's own YouTube channel.</li>
+  </ul>
+  <p>AI Studio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>2. TikTok Data Accessed</h2>
+  <p>With the owner's explicit authorization through TikTok Login Kit, AI Studio may access:</p>
+  <ul>
+    <li>Basic profile info (<code>user.info.basic</code>) and profile statistics (<code>user.info.stats</code>).</li>
+    <li>The list of the owner's public videos and their statistics (<code>video.list</code>).</li>
+    <li>Posting the owner's own videos with their caption (<code>video.publish</code>) or uploading them to the owner's TikTok inbox as drafts (<code>video.upload</code>).</li>
+  </ul>
+
+  <h2>3. How Data Is Used</h2>
+  <p>Authorized credentials and API access are used solely to upload/publish videos initiated or scheduled by the owner and to display the owner's own channel statistics inside the local desktop app. Data is never used for advertising, profiling, or AI model training.</p>
+
+  <h2>4. Storage &amp; Security</h2>
+  <p>All application data and OAuth tokens stay strictly on the owner's local computer in files restricted to owner-only permissions (<code>0600</code>). AI Studio has no external backend server, no cloud database, no analytics, and no ads.</p>
+
+  <h2>5. Data Sharing</h2>
+  <p>User data is never sold, rented, or shared with any third party, except as strictly required to communicate directly with the official YouTube Data API and TikTok API endpoints when uploading videos.</p>
+
+  <h2>6. Revoking Access &amp; Data Deletion</h2>
+  <ul>
+    <li><strong>Google / YouTube:</strong> revoke access at any time at <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+    <li><strong>TikTok:</strong> revoke access at any time in TikTok &rarr; Settings &rarr; Security &rarr; Manage app permissions.</li>
+    <li><strong>Local data:</strong> deleting the local token files in <code>~/.config/ai-studio/</code> removes all stored credentials immediately.</li>
+  </ul>
+
+  <h2>7. Contact</h2>
+  <p>For any questions regarding this privacy policy, contact: <a href="mailto:phamanh1289@gmail.com">phamanh1289@gmail.com</a></p>
+
+  <nav>
+    <a href="./">Home</a>
+    <a href="./terms.html">Terms of Service</a>
+  </nav>
+</body>
+</html>

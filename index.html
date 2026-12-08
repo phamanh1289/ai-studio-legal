@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Studio — Personal Desktop Video Tool</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .card { background: #161b22; border-color: #30363d; }
+      .muted { color: #8b949e; }
+    }
+    h1 { margin-bottom: 6px; font-size: 1.9rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    .muted { color: #57606a; font-size: 0.95rem; }
+    .card {
+      margin: 24px 0;
+      padding: 18px 20px;
+      border: 1px solid #d0d7de;
+      border-radius: 10px;
+      background: #f6f8fa;
+    }
+    nav { margin-top: 28px; padding-top: 16px; border-top: 1px solid #d0d7de; display: flex; gap: 20px; flex-wrap: wrap; }
+    a { color: #0969da; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>AI Studio</h1>
+  <p class="muted">Personal desktop short-video production and publishing tool.</p>
+
+  <div class="card">
+    <p><strong>AI Studio</strong> is a local desktop application built for personal use by its owner to render short-form videos and publish them to the owner's own social channels.</p>
+  </div>
+
+  <h2>Key Capabilities</h2>
+  <ul>
+    <li><strong>Local video rendering:</strong> composes narration, captions, background music, and scenes locally with FFmpeg.</li>
+    <li><strong>YouTube publishing:</strong> uploads rendered videos to the owner's own YouTube channel via the YouTube Data API v3 (<code>youtube.upload</code>) only when explicitly initiated or scheduled by the owner.</li>
+    <li><strong>TikTok publishing:</strong> uploads or publishes videos to the owner's own TikTok account and displays basic channel/video statistics inside the local app.</li>
+  </ul>
+
+  <h2>Privacy &amp; Security</h2>
+  <p>AI Studio runs locally on the owner's computer (<code>127.0.0.1</code>). OAuth tokens are stored locally with owner-only file permissions and are never shared with third parties.</p>
+
+  <h2>Contact</h2>
+  <p>Developer contact: <a href="mailto:phamanh1289@gmail.com">phamanh1289@gmail.com</a></p>
+
+  <nav>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Service</a>
+  </nav>
+</body>
+</html>
